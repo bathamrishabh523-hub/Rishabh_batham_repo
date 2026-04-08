@@ -1,0 +1,4 @@
+Hello everyone.
+This my git example file.
+I hope you are doing good.
+Everything fine.
